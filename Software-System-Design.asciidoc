@@ -1,14 +1,13 @@
-= Integrating with an external via JMS
+= Integrating with an "external" system via messaging (e.g. JMS)
 
-Check JMS message *requirements* - (When? If agile, story elaboration?)
+Check (JMS) message *requirements* - (When? If SDLC == agile, during story elaboration)
 
 Read 
 
 * http://docs.oracle.com/cd/E13222_01/wls/docs100/jms/design_best_practices.html#wp1058705
 * http://activemq.apache.org/what-is-the-difference-between-persistent-and-non-persistent-delivery.html
 * http://activemq.apache.org/async-sends.html
-
-WebSphere Application Server V8.5 Concepts, Planning, and Design Guide
-https://books.google.com.au/books?id=dvjHAgAAQBAJ&lpg=PA466&ots=k-ZNJmDvEJ&dq=design%20%20persistent%20jms&pg=PA466#v=onepage&q=design%20%20persistent%20jms&f=false
+* WebSphere Application Server V8.5 Concepts, Planning, and Design Guide
+  https://books.google.com.au/books?id=dvjHAgAAQBAJ&lpg=PA466&ots=k-ZNJmDvEJ&dq=design%20%20persistent%20jms&pg=PA466#v=onepage&q=design%20%20persistent%20jms&f=false
 
 etc.
