@@ -20,10 +20,13 @@ Thus,
 
 
 = Options
+
 == Use shorter fixed length JMS selector
 No. There are no standard usable JMS headers that are copied to the reply message. No control over reply headers. No control over down stream systems.
+
 == Scale processes
 Yes. Increased resource usage. Possible un-balanced distribution of workload.
+
 == Use JMS to JMS bridge (e.g. ActiveMQ) with unique temporary reply queues per (client) process
 Yes. Support.
 
