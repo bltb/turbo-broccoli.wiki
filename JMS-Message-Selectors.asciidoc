@@ -22,9 +22,9 @@ Thus,
 ==== Use shorter fixed length JMS selector
 No. No usable JMS headers that are copied to the *reply* message. No control over *reply* headers. No control over external systems.
 
-- [x] JMS_IBM_MQMD_AccountingToken
-- [x] JMS_IBM_MQMD_ApplIdentityData
-- [ ] Custom message UUID with custom selector="MessageID LIKE '%PID-ID%'".
+- No. JMS_IBM_MQMD_AccountingToken
+- No. JMS_IBM_MQMD_ApplIdentityData
+- Maybe. Custom message UUID with custom selector="MessageID LIKE '%PID-ID%'".
   Complex. Too custom. Requires testing, maintenance and configuration.
 
 ==== Multiple +Listener+ instances each using a unique (short) JMS selector
@@ -37,7 +37,7 @@ Yes. Requires more resources. Regardless, risk of un-balanced distribution of wo
 Yes. Requires support.
 
 
-==
+== Questions
 
 Is it possible to have a unique (maybe temporary / dynamic) reply queue per process?
 
