@@ -52,4 +52,7 @@ Is it possible to use a unique topic per process?
 
 == Links
 
+ftp://public.dhe.ibm.com/software/integration/support/supportpacs/individual/mp0b.pdf
+
 https://docs.jboss.org/jbossmessaging/docs/usermanual-2.0.0.beta1/html/perf-tuning.html
+
