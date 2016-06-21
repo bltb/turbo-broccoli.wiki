@@ -10,7 +10,7 @@ Is it possible to have a unique (maybe temporary / dynamic) reply queue per proc
 
 Is it possible to use a unique topic per process?
 
-TIP: Thus,
+CAUTION: Thus,
 
 * Requires JMS selector
 * Maximum JMS selector string length is 10240
