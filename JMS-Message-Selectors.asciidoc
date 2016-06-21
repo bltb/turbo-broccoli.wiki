@@ -13,9 +13,16 @@ Thus,
 
 Thus,
 
-* Maximum in-flight messages 10240 / ~60 = ~170
-* Maximum throughput = ~170 / response time in seconds = ~170 / 4.0 = ~42.0 per second
+* Maximum in-flight messages 10240 / 70 = ~138
+* Maximum throughput = ~138 / response time in seconds = ~138 / 4.0 = ~34 per second
 
+[source,python]
+----
+len(" OR JMSCorrelationID='ID:574d51373053616d706c65436f7272656c6174696f6e4944'")
+# 74
+( 10240 / 74.0 ) / 4.0
+# 34.5945945945946
+----
 
 === Solutions
 
