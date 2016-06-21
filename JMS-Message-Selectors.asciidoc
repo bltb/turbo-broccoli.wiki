@@ -26,8 +26,8 @@ Thus,
 == Use shorter fixed length JMS selector
 No. There are no standard usable JMS headers that are copied to the reply message. No control over reply headers. No control over external systems.
 
-- [X] JMS_IBM_MQMD_AccountingToken
-- [X] JMS_IBM_MQMD_ApplIdentityData
+- [x] JMS_IBM_MQMD_AccountingToken
+- [x] JMS_IBM_MQMD_ApplIdentityData
 - [ ] Custom message UUID
 
 == Scale processes
