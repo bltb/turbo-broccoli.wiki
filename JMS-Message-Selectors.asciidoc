@@ -1,0 +1,7 @@
+= JMS Message Selectors
+
+== Problem
+
+* Single (1) send / request queue
+* Single (1) receive / reply queue
+* Multiple 
