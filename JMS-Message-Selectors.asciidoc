@@ -4,9 +4,9 @@
 
 * Single (1) send / request queue
 * Single (1) receive / reply queue
-* Multiple processes share single reply queue
+* Multiple (client) processes share single reply queue
 
-Is it possible to have a unique reply queue per process?
+Is it possible to have a unique (maybe temporary / dynamic) reply queue per process?
 
 Thus,
 
@@ -17,3 +17,14 @@ Thus,
 
 * Maximum in-flight messages 10240 / ~60 = ~170
 * Maximum throughput = ~170 / response time in seconds = ~170 / 4.0 = ~42.0 per second
+
+
+= Options
+== Use shorter fixed length JMS selector
+No. There are no standard usable JMS headers that are copied to the reply message. No control over reply headers. No control over down stream systems.
+== Scale processes
+Yes. Increased resource usage. Possible un-balanced distribution of workload.
+== Use JMS to JMS bridge (e.g. ActiveMQ) with unique temporary reply queues per (client) process
+Yes. Support.
+
+
