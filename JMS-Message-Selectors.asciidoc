@@ -1,14 +1,9 @@
-= JMS Message Selectors
+== JMS Message Selectors
 
-== Problem
+=== Problem
 
-* Single (1) send / request queue
-* Single (1) receive / reply queue
-* Multiple (client) processes share single reply queue
-
-Is it possible to have a unique (maybe temporary / dynamic) reply queue per process?
-
-Is it possible to use a unique topic per process?
+* Single (1) receive / *reply* queue.
+* Multiple (client) processes share single *reply* queue.
 
 Thus,
 
@@ -21,20 +16,29 @@ Thus,
 * Maximum throughput = ~170 / response time in seconds = ~170 / 4.0 = ~42.0 per second
 
 
-= Options
+=== Solutions
 
-== Use shorter fixed length JMS selector
-No. There are no standard usable JMS headers that are copied to the reply message. No control over reply headers. No control over external systems.
+==== Use shorter fixed length JMS selector
+No. No usable JMS headers that are copied to the *reply* message. No control over *reply* headers. No control over external systems.
 
 - [x] JMS_IBM_MQMD_AccountingToken
 - [x] JMS_IBM_MQMD_ApplIdentityData
-- [ ] Custom message UUID
+- [ ] Custom message UUID with custom selector="MessageID LIKE '%PID-ID%'". Too
+  complex. Too custom. Requires maintenance and configuration.
 
-== Scale processes
+==== Scale processes
 Yes. Requires more resources. Regardless, risk of un-balanced distribution of workload.
 
-== Use JMS to JMS bridge (e.g. ActiveMQ) with unique temporary reply queues per (client) process
+==== Use JMS to JMS bridge (e.g. ActiveMQ) with unique temporary reply queues per (client) process
 Yes. Requires support.
 
+
+==
+
+Is it possible to have a unique (maybe temporary / dynamic) reply queue per process?
+
+Is it possible to use a unique topic per process?
+
+== Links
 
 https://docs.jboss.org/jbossmessaging/docs/usermanual-2.0.0.beta1/html/perf-tuning.html
