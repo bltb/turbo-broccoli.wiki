@@ -8,9 +8,11 @@
 
 Is it possible to have a unique (maybe temporary / dynamic) reply queue per process?
 
+Is it possible to use a unique topic per process?
+
 Thus,
 
-* Require JMS selector
+* Requires JMS selector
 * Maximum JMS selector string length is 10240
 
 Thus,
@@ -22,12 +24,17 @@ Thus,
 = Options
 
 == Use shorter fixed length JMS selector
-No. There are no standard usable JMS headers that are copied to the reply message. No control over reply headers. No control over down stream systems.
+No. There are no standard usable JMS headers that are copied to the reply message. No control over reply headers. No control over external systems.
+
+[x] JMS_IBM_MQMD_AccountingToken
+[x] JMS_IBM_MQMD_ApplIdentityData
+[ ] Custom message UUID
 
 == Scale processes
-Yes. Increased resource usage. Possible un-balanced distribution of workload.
+Yes. Requires more resources. Regardless, risk of un-balanced distribution of workload.
 
 == Use JMS to JMS bridge (e.g. ActiveMQ) with unique temporary reply queues per (client) process
-Yes. Support.
+Yes. Requires support.
 
 
+https://docs.jboss.org/jbossmessaging/docs/usermanual-2.0.0.beta1/html/perf-tuning.html
