@@ -10,7 +10,7 @@ Is it possible to have a unique (maybe temporary / dynamic) reply queue per proc
 
 Is it possible to use a unique topic per process?
 
-Thus,
+TIP Thus,
 
 * Requires JMS selector
 * Maximum JMS selector string length is 10240
@@ -26,9 +26,9 @@ Thus,
 == Use shorter fixed length JMS selector
 No. There are no standard usable JMS headers that are copied to the reply message. No control over reply headers. No control over external systems.
 
-[x] JMS_IBM_MQMD_AccountingToken
-[x] JMS_IBM_MQMD_ApplIdentityData
-[ ] Custom message UUID
+- [X] JMS_IBM_MQMD_AccountingToken
+- [X] JMS_IBM_MQMD_ApplIdentityData
+- [ ] Custom message UUID
 
 == Scale processes
 Yes. Requires more resources. Regardless, risk of un-balanced distribution of workload.
