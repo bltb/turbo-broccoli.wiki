@@ -3,8 +3,11 @@
 
 === Problem
 
-* Single (1) receive / *reply* queue.
-* Multiple (client) processes share single *reply* queue.
+==== Limitations
+* IBM WebSphere MQ 7.5
+* Single (1) receive / *REPLY* queue.
+* Multiple (client) processes share single *REPLY* queue.
+* Spring JMS and Apache Camel (+DefaultMessageListenerContainer+)
 
 Thus,
 
