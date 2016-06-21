@@ -4,4 +4,16 @@
 
 * Single (1) send / request queue
 * Single (1) receive / reply queue
-* Multiple 
+* Multiple processes share single reply queue
+
+Is it possible to have a unique reply queue per process?
+
+Thus,
+
+* Require JMS selector
+* Maximum JMS selector string length is 10240
+
+Thus,
+
+* Maximum in-flight messages 10240 / ~60 = ~170
+* Maximum throughput = ~170 / response time in seconds = ~170 / 4.0 = ~42.0 per second
