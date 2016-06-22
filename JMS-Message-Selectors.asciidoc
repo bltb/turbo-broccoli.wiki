@@ -42,7 +42,13 @@ No. No usable JMS headers that are copied to the *reply* message. No control ove
   http://comments.gmane.org/gmane.comp.apache.camel.user/13857
 
 ==== Multiple +Listener+ instances each using a unique (short) JMS selector
-Maybe. Requires more resources. Complex. Requires testing, maintenance and configuration.
+Maybe.
+
+https://github.com/apache/camel/blob/master/components/camel-jms/src/main/java/org/apache/camel/component/jms/reply/MessageSelectorCreator.java
+
+https://github.com/apache/camel/blob/master/camel-core/src/main/java/org/apache/camel/impl/ActiveMQUuidGenerator.java
+
+What does consumer do?
 
 ==== Scale processes
 Yes. Requires more resources. Regardless, risk of un-balanced distribution of workload.
