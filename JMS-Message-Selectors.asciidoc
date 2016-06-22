@@ -36,6 +36,8 @@ No. No usable JMS headers that are copied to the *reply* message. No control ove
 - No. JMS_IBM_MQMD_ApplIdentityData
 - Maybe. Custom message UUID with custom selector="MessageID LIKE '%PID-ID%'".
   Complex. Too custom. Requires testing, maintenance and configuration.
+- No. replyToDestinationSelectorName
+  http://comments.gmane.org/gmane.comp.apache.camel.user/13857
 
 ==== Multiple +Listener+ instances each using a unique (short) JMS selector
 Maybe. Requires more resources. Complex. Requires testing, maintenance and configuration.
