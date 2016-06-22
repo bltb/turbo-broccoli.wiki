@@ -12,7 +12,9 @@
 Thus,
 
 * Requires JMS selector
-* Maximum JMS selector string length is 10240
+* Maximum JMS selector string length is **10240**
+
+https://www.ibm.com/support/knowledgecenter/SSFKSJ_7.5.0/com.ibm.mq.javadoc.doc/WMQJMSClasses/constant-values.html
 
 Thus,
 
