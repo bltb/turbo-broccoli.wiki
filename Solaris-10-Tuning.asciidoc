@@ -1,0 +1,19 @@
+
+Source http://www.psc.edu/index.php/networking/641-tcp-tune
+
+[source,bash]
+----
+# Set the maximum (send or receive) TCP buffer size an application can request:
+
+  ndd -set /dev/tcp tcp_max_buf 4000000
+
+# Set the maximum congestion window:
+
+  ndd -set /dev/tcp tcp_cwnd_max 4000000
+
+# Set the default send and receive buffer sizes:
+
+  ndd -set /dev/tcp tcp_xmit_hiwat 4000000
+  ndd -set /dev/tcp tcp_recv_hiwat 4000000
+
+----
