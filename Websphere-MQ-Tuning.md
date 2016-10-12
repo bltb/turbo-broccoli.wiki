@@ -12,3 +12,10 @@ http://www.mqtechconference.com/sessions_v2013/MQ_Internals_DeepDive.pdf
 
     COMPMSG
 
+http://www-01.ibm.com/support/docview.wss?uid=swg1IV58073
+
+http://www.ibm.com/support/knowledgecenter/SSFKSJ_7.5.0/com.ibm.mq.con.doc/q018990_.htm
+
+http://www.ibm.com/support/knowledgecenter/SSFKSJ_7.5.0/com.ibm.mq.mon.doc/q038090_.htm
+
+http://www.ibm.com/support/knowledgecenter/SSFKSJ_7.5.0/com.ibm.mq.tro.doc/q039220_.htm
