@@ -1,3 +1,7 @@
+Determining whether the channel can process messages fast enough
+
+http://www.ibm.com/support/knowledgecenter/SSFKSJ_7.5.0/com.ibm.mq.mon.doc/q038110_.htm
+
 http://www-01.ibm.com/support/docview.wss?uid=swg24006866
 
 http://www.mqtechconference.com/sessions_v2013/MQ_Internals_DeepDive.pdf
